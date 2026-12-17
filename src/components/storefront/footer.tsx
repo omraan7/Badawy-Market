@@ -85,14 +85,24 @@ export function Footer({
 
       <div className="border-t border-white/10 py-4 text-center text-xs text-white/70">
     
-        <a
-          href="https://personal-portfolio-ten-inky-81.vercel.app/"
-          target="_blank"
-          rel="noopener noreferrer"
-          className="ml-2 inline-block bg-gradient-to-r from-white via-sky-400 to-blue-600 bg-[length:200%_auto] bg-clip-text text-lg font-bold text-transparent animate-gradient hover:brightness-125 transition-all duration-300"
-        >
-          Mohamed Omran
-        </a>
+    
+<a
+  href="https://personal-portfolio-ten-inky-81.vercel.app/"
+  target="_blank"
+  rel="noopener noreferrer"
+  className="group relative mx-2 inline-block bg-gradient-to-r from-white via-sky-400 to-blue-600 bg-[length:200%_auto] bg-clip-text text-lg font-bold text-transparent animate-gradient transition-all duration-300 hover:brightness-150"
+>
+  Mohamed Omran
+
+  {/* Animated underline */}
+  <span className="absolute -bottom-1 left-0 h-[2px] w-full origin-left scale-x-100 rounded-full bg-gradient-to-r from-sky-400 via-blue-500 to-sky-400 animate-underline-flow" />
+
+  {/* Link indicator */}
+  <span className="ml-1 mr-2 inline-block text-sky-400 transition-transform duration-300 group-hover:translate-x-1">
+     ↗ 
+  </span>
+</a>
+
             © {new Date().getFullYear()} All Rights Reserved.
       </div>
     </footer>

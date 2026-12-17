@@ -18,10 +18,21 @@ export function formatDateTime(iso: string, locale: Locale): string {
 }
 
 /** Standard wa.me link (no WhatsApp Business API). */
+
+/** Standard wa.me link with Egyptian phone number normalization. */
 export function whatsappLink(number: string, message?: string): string {
-  const digits = number.replace(/\D/g, "");
+  let digits = number.replace(/\D/g, "");
+
+  // Convert Egyptian local number to international format.
+  if (digits.startsWith("0")) {
+    digits = "20" + digits.slice(1);
+  } else if (!digits.startsWith("20")) {
+    digits = "20" + digits;
+  }
+
   return `https://wa.me/${digits}${message ? `?text=${encodeURIComponent(message)}` : ""}`;
 }
+
 
 export const unitKey = (unit: ProductUnit) => `units.${unit}`;
 

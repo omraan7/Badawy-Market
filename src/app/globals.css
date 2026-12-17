@@ -40,3 +40,20 @@ body {
 .animate-gradient {
   animation: gradient-flow 4s linear infinite;
 }
+
+
+@keyframes underline-flow {
+  0%, 100% {
+    transform: scaleX(0.2);
+    transform-origin: left;
+  }
+
+  50% {
+    transform: scaleX(1);
+    transform-origin: left;
+  }
+}
+
+.animate-underline-flow {
+  animation: underline-flow 1.5s ease-in-out infinite;
+}
