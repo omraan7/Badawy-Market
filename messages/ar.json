@@ -1,0 +1,113 @@
+{
+  "language": { "switchTo": "English" },
+  "nav": { "home": "الرئيسية", "products": "المنتجات", "categories": "الأقسام", "contact": "تواصل معنا" },
+  "header": { "searchPlaceholder": "ابحث عن منتج...", "menu": "القائمة" },
+  "hero": {
+    "badge": "طازج كل يوم",
+    "title": "أهلاً بك في {name}",
+    "subtitle": "كل ما يحتاجه بيتك بأسعار مناسبة. تصفح منتجاتنا وعروضنا.",
+    "browse": "تصفح المنتجات",
+    "offers": "عروض اليوم"
+  },
+  "home": {
+    "categories": "تسوق حسب القسم",
+    "featured": "منتجات مميزة",
+    "products": "منتجاتنا",
+    "storeInfo": "عن المتجر",
+    "contact": "تواصل معنا"
+  },
+  "common": {
+    "search": "بحث", "viewAll": "عرض الكل", "retry": "حاول مرة أخرى", "cancel": "إلغاء", "save": "حفظ",
+    "saved": "تم الحفظ بنجاح", "deleted": "تم الحذف بنجاح", "delete": "حذف", "edit": "تعديل",
+    "back": "رجوع", "close": "إغلاق", "name": "الاسم", "description": "الوصف", "status": "الحالة",
+    "active": "مفعّل", "inactive": "غير مفعّل", "toggleStatus": "تغيير الحالة", "whatsapp": "واتساب"
+  },
+  "pagination": { "previous": "الصفحة السابقة", "next": "الصفحة التالية", "page": "صفحة {page} من {total}" },
+  "filters": {
+    "category": "القسم", "allCategories": "كل الأقسام", "sort": "ترتيب حسب", "sortName": "الاسم (أ - ي)",
+    "sortPriceAsc": "السعر: من الأقل للأعلى", "sortPriceDesc": "السعر: من الأعلى للأقل",
+    "availableOnly": "المتاح فقط", "discountedOnly": "العروض فقط"
+  },
+  "products": {
+    "empty": "لا توجد منتجات", "emptyHint": "جرّب تغيير البحث أو الفلاتر.", "count": "{count} منتج",
+    "add": "إضافة منتج", "create": "إنشاء المنتج", "created": "تم إنشاء المنتج. يمكنك إضافة الصور الآن.",
+    "basic": "البيانات الأساسية", "pricing": "السعر والمخزون", "chooseCategory": "اختر القسم",
+    "hasVariants": "هذا المنتج له أنواع (أحجام، نكهات...)",
+    "variants": "الأنواع", "variantsCount": "{count} أنواع", "addVariant": "إضافة نوع", "editVariant": "تعديل النوع",
+    "variantsHint": "لكل نوع كود (SKU) وسعر ومخزون خاص به.", "variantImage": "صورة النوع",
+    "deleteVariant": "حذف النوع", "deleteVariantMessage": "هل تريد حذف النوع \"{name}\"؟ لا يمكن حذف نوع له سجل مخزون، قم بتعطيله بدلاً من ذلك.",
+    "showWhenOutOfStock": "إظهاره في المتجر عند نفاد المخزون", "oldPriceHint": "السعر قبل الخصم (يجب أن يكون أعلى من السعر).",
+    "images": "الصور", "imagesHint": "حتى {max} صور (JPEG أو PNG أو WebP، بحد أقصى 4 ميجا للصورة).",
+    "featured": "منتج مميز", "showOnHome": "إظهاره في الصفحة الرئيسية", "featuredOrder": "الترتيب", "featuredOrderHint": "الأرقام الأقل تظهر أولاً.",
+    "archive": "أرشفة", "restore": "استعادة", "archived": "مؤرشف", "activeList": "المنتجات الحالية", "archivedList": "المنتجات المؤرشفة",
+    "archiveMessage": "هل تريد أرشفة \"{name}\"؟ سيختفي من المتجر ويمكنك استعادته لاحقاً.",
+    "restoreMessage": "هل تريد استعادة \"{name}\"؟", "archivedNotice": "هذا المنتج مؤرشف. قم باستعادته لتتمكن من تعديله."
+  },
+  "product": {
+    "price": "السعر", "oldPrice": "السعر القديم", "unit": "الوحدة", "sku": "كود المنتج (SKU)", "barcode": "الباركود", "from": "يبدأ من",
+    "inStock": "متوفر", "outOfStock": "غير متوفر", "offer": "عرض", "discountPercent": "خصم {percent}%",
+    "options": "الأنواع المتاحة", "description": "الوصف", "askWhatsapp": "اسأل عن المنتج عبر واتساب"
+  },
+  "units": { "PIECE": "قطعة", "PACK": "عبوة", "BOX": "علبة", "KG": "كيلوجرام", "GRAM": "جرام", "LITER": "لتر" },
+  "categories": {
+    "empty": "لا توجد أقسام بعد", "add": "إضافة قسم", "edit": "تعديل القسم", "image": "صورة القسم",
+    "order": "ترتيب العرض", "orderHint": "الأرقام الأقل تظهر أولاً.", "productCount": "المنتجات",
+    "deleteTitle": "حذف القسم", "deleteMessage": "هل تريد حذف القسم \"{name}\"؟ يمكن حذف الأقسام الفارغة فقط."
+  },
+  "store": { "hours": "مواعيد العمل", "noHours": "مواعيد العمل غير متاحة حالياً." },
+  "days": { "sat": "السبت", "sun": "الأحد", "mon": "الاثنين", "tue": "الثلاثاء", "wed": "الأربعاء", "thu": "الخميس", "fri": "الجمعة" },
+  "contact": { "text": "عندك سؤال عن منتج أو عرض؟ تواصل معنا على واتساب.", "whatsappCta": "تحدث معنا على واتساب" },
+  "footer": { "links": "روابط سريعة", "contact": "تواصل معنا", "rights": "جميع الحقوق محفوظة." },
+  "upload": {
+    "upload": "رفع", "replace": "استبدال", "remove": "حذف الصورة", "removeMessage": "هل تريد حذف هذه الصورة؟",
+    "invalidType": "يُسمح فقط بصور JPEG أو PNG أو WebP.", "tooLarge": "حجم الصورة كبير (الحد الأقصى {max} ميجا)."
+  },
+  "auth": {
+    "loginTitle": "تسجيل دخول المدير", "email": "البريد الإلكتروني", "password": "كلمة المرور", "login": "تسجيل الدخول", "forgot": "نسيت كلمة المرور؟",
+    "sessionExpired": "انتهت الجلسة. من فضلك سجّل الدخول مرة أخرى.", "forgotTitle": "نسيت كلمة المرور",
+    "forgotText": "أدخل بريدك الإلكتروني وسنرسل لك كوداً من 6 أرقام.", "sendCode": "إرسال الكود",
+    "codeSent": "إذا كان الحساب موجوداً فقد تم إرسال كود إلى بريده.", "codeSentCurrent": "تم إرسال كود إلى بريدك الحالي.",
+    "codeSentNew": "تم إرسال كود إلى البريد الجديد.", "backToLogin": "العودة لتسجيل الدخول",
+    "resetTitle": "إعادة تعيين كلمة المرور", "otp": "كود التحقق", "newPassword": "كلمة المرور الجديدة",
+    "passwordRules": "8 أحرف على الأقل، وتحتوي على حرف ورقم.", "resetPassword": "إعادة التعيين",
+    "resetDone": "تم تغيير كلمة المرور. يمكنك تسجيل الدخول الآن."
+  },
+  "admin": {
+    "title": "لوحة التحكم", "viewSite": "عرض الموقع", "logout": "تسجيل الخروج",
+    "nav": { "dashboard": "الرئيسية", "products": "المنتجات", "categories": "الأقسام", "inventory": "المخزون", "settings": "الإعدادات" },
+    "dashboard": {
+      "welcome": "أدر متجرك من هنا.",
+      "products": "إضافة وتعديل المنتجات والصور والأنواع.",
+      "categories": "تنظيم المنتجات في أقسام.",
+      "inventory": "إضافة أو خصم أو تصحيح المخزون ومتابعة السجل.",
+      "settings": "بيانات المتجر والشعار ومواعيد العمل والحساب."
+    }
+  },
+  "inventory": {
+    "subtitle": "كل تغيير في المخزون يتم تسجيله في السجل.", "adjust": "تعديل المخزون", "searchProduct": "ابحث عن منتج لتعديل مخزونه...",
+    "currentStock": "المخزون الحالي", "stock": "المخزون", "type": "النوع", "allTypes": "كل الأنواع",
+    "types": { "ADD": "إضافة", "REMOVE": "خصم", "CORRECTION": "تصحيح" },
+    "quantity": "الكمية", "newTotal": "الكمية الإجمالية الجديدة", "initialQty": "الكمية الافتتاحية", "reason": "السبب",
+    "reasonHint": "3 أحرف على الأقل، مثال: \"توريد جديد\".", "apply": "تطبيق", "done": "تم تحديث المخزون",
+    "history": "سجل المخزون", "date": "التاريخ", "change": "التغيير", "noMovements": "لا توجد حركات بعد", "showAll": "عرض كل المنتجات"
+  },
+  "settings": {
+    "tabStore": "المتجر", "tabAccount": "الحساب", "images": "الشعار والغلاف", "logo": "الشعار", "cover": "صورة الغلاف",
+    "storeInfo": "بيانات المتجر", "name": "اسم المتجر", "address": "العنوان", "phone": "رقم الهاتف", "whatsapp": "رقم واتساب",
+    "whatsappHint": "أرقام مع كود الدولة، مثال: +201001234567.", "hoursHint": "نص حر مثل 09:00-23:00 أو closed. اتركه فارغاً لإخفاء اليوم.",
+    "changePassword": "تغيير كلمة المرور", "changePasswordText": "سنرسل كوداً إلى بريدك الحالي لتأكيد التغيير.",
+    "passwordChanged": "تم تغيير كلمة المرور", "changeEmail": "تغيير البريد الإلكتروني", "newEmail": "البريد الجديد", "emailChanged": "تم تغيير البريد الإلكتروني"
+  },
+  "errors": {
+    "generic": "حدث خطأ ما. من فضلك حاول مرة أخرى.", "loadFailed": "تعذّر تحميل البيانات", "tryAgain": "من فضلك حاول مرة أخرى بعد قليل.",
+    "notFoundTitle": "الصفحة غير موجودة", "notFoundText": "الصفحة التي تبحث عنها غير موجودة أو لم تعد متاحة.",
+    "VALIDATION_ERROR": "من فضلك راجع الحقول المحددة.", "BAD_REQUEST": "طلب غير صالح", "UNAUTHORIZED": "من فضلك سجّل الدخول مرة أخرى.",
+    "INVALID_CREDENTIALS": "البريد الإلكتروني أو كلمة المرور غير صحيحة.", "NOT_FOUND": "غير موجود.", "CONFLICT": "لا يمكن تنفيذ هذا الإجراء الآن",
+    "PAYLOAD_TOO_LARGE": "حجم الملف أو الطلب كبير جداً.", "RATE_LIMITED": "محاولات كثيرة. انتظر قليلاً ثم حاول مرة أخرى.",
+    "OTP_INVALID": "الكود غير صحيح أو منتهي.", "OTP_ATTEMPTS_EXCEEDED": "محاولات خاطئة كثيرة. اطلب كوداً جديداً.",
+    "OTP_COOLDOWN": "انتظر قليلاً قبل طلب كود جديد", "INVALID_FILE_TYPE": "يُسمح فقط بصور JPEG أو PNG أو WebP.",
+    "INVALID_UPLOAD": "رفع غير صالح.", "IMAGE_UPLOAD_FAILED": "فشل رفع الصورة. حاول مرة أخرى.",
+    "MAIL_FAILED": "تعذّر إرسال البريد. حاول مرة أخرى.", "INTERNAL_ERROR": "خطأ في الخادم. حاول لاحقاً.",
+    "NETWORK_ERROR": "خطأ في الاتصال. تحقق من الإنترنت.", "FORBIDDEN": "هذا الإجراء غير مسموح."
+  }
+}

@@ -1,0 +1,113 @@
+{
+  "language": { "switchTo": "العربية" },
+  "nav": { "home": "Home", "products": "Products", "categories": "Categories", "contact": "Contact" },
+  "header": { "searchPlaceholder": "Search for products...", "menu": "Menu" },
+  "hero": {
+    "badge": "Fresh every day",
+    "title": "Welcome to {name}",
+    "subtitle": "Everything your home needs at fair prices. Browse our products and offers.",
+    "browse": "Browse products",
+    "offers": "Today's offers"
+  },
+  "home": {
+    "categories": "Shop by category",
+    "featured": "Featured products",
+    "products": "Our products",
+    "storeInfo": "About the store",
+    "contact": "Contact us"
+  },
+  "common": {
+    "search": "Search", "viewAll": "View all", "retry": "Try again", "cancel": "Cancel", "save": "Save",
+    "saved": "Saved successfully", "deleted": "Deleted successfully", "delete": "Delete", "edit": "Edit",
+    "back": "Back", "close": "Close", "name": "Name", "description": "Description", "status": "Status",
+    "active": "Active", "inactive": "Inactive", "toggleStatus": "Change status", "whatsapp": "WhatsApp"
+  },
+  "pagination": { "previous": "Previous page", "next": "Next page", "page": "Page {page} of {total}" },
+  "filters": {
+    "category": "Category", "allCategories": "All categories", "sort": "Sort by", "sortName": "Name (A-Z)",
+    "sortPriceAsc": "Price: low to high", "sortPriceDesc": "Price: high to low",
+    "availableOnly": "Available only", "discountedOnly": "Offers only"
+  },
+  "products": {
+    "empty": "No products found", "emptyHint": "Try changing your search or filters.", "count": "{count} products",
+    "add": "Add product", "create": "Create product", "created": "Product created. You can add images now.",
+    "basic": "Basic information", "pricing": "Price and stock", "chooseCategory": "Choose a category",
+    "hasVariants": "This product has variants (sizes, flavors...)",
+    "variants": "Variants", "variantsCount": "{count} variants", "addVariant": "Add variant", "editVariant": "Edit variant",
+    "variantsHint": "Each variant has its own SKU, price and stock.", "variantImage": "Variant image",
+    "deleteVariant": "Delete variant", "deleteVariantMessage": "Delete the variant \"{name}\"? A variant with stock history cannot be deleted; deactivate it instead.",
+    "showWhenOutOfStock": "Show in the store when out of stock", "oldPriceHint": "Price before the discount (must be higher than the price).",
+    "images": "Images", "imagesHint": "Up to {max} images (JPEG, PNG or WebP, 4 MB each).",
+    "featured": "Featured product", "showOnHome": "Show on the home page", "featuredOrder": "Order", "featuredOrderHint": "Lower numbers appear first.",
+    "archive": "Archive", "restore": "Restore", "archived": "Archived", "activeList": "Active products", "archivedList": "Archived products",
+    "archiveMessage": "Archive \"{name}\"? It will disappear from the store. You can restore it later.",
+    "restoreMessage": "Restore \"{name}\"?", "archivedNotice": "This product is archived. Restore it to edit it."
+  },
+  "product": {
+    "price": "Price", "oldPrice": "Old price", "unit": "Unit", "sku": "SKU", "barcode": "Barcode", "from": "From",
+    "inStock": "In stock", "outOfStock": "Out of stock", "offer": "Offer", "discountPercent": "-{percent}%",
+    "options": "Options", "description": "Description", "askWhatsapp": "Ask about this product on WhatsApp"
+  },
+  "units": { "PIECE": "Piece", "PACK": "Pack", "BOX": "Box", "KG": "Kilogram", "GRAM": "Gram", "LITER": "Liter" },
+  "categories": {
+    "empty": "No categories yet", "add": "Add category", "edit": "Edit category", "image": "Category image",
+    "order": "Display order", "orderHint": "Lower numbers appear first.", "productCount": "Products",
+    "deleteTitle": "Delete category", "deleteMessage": "Delete the category \"{name}\"? Only empty categories can be deleted."
+  },
+  "store": { "hours": "Opening hours", "noHours": "Opening hours are not available yet." },
+  "days": { "sat": "Saturday", "sun": "Sunday", "mon": "Monday", "tue": "Tuesday", "wed": "Wednesday", "thu": "Thursday", "fri": "Friday" },
+  "contact": { "text": "Questions about a product or an offer? Contact us on WhatsApp.", "whatsappCta": "Chat on WhatsApp" },
+  "footer": { "links": "Quick links", "contact": "Contact", "rights": "All rights reserved." },
+  "upload": {
+    "upload": "Upload", "replace": "Replace", "remove": "Remove image", "removeMessage": "Remove this image?",
+    "invalidType": "Only JPEG, PNG or WebP images are allowed.", "tooLarge": "The image is too large (max {max} MB)."
+  },
+  "auth": {
+    "loginTitle": "Admin login", "email": "Email", "password": "Password", "login": "Log in", "forgot": "Forgot your password?",
+    "sessionExpired": "Your session has ended. Please log in again.", "forgotTitle": "Forgot password",
+    "forgotText": "Enter your email and we will send you a 6-digit code.", "sendCode": "Send code",
+    "codeSent": "If the account exists, a code was sent to its email.", "codeSentCurrent": "A code was sent to your current email.",
+    "codeSentNew": "A code was sent to the new email address.", "backToLogin": "Back to login",
+    "resetTitle": "Reset password", "otp": "Verification code", "newPassword": "New password",
+    "passwordRules": "At least 8 characters, with a letter and a number.", "resetPassword": "Reset password",
+    "resetDone": "Password changed. You can log in now."
+  },
+  "admin": {
+    "title": "Admin panel", "viewSite": "View website", "logout": "Log out",
+    "nav": { "dashboard": "Dashboard", "products": "Products", "categories": "Categories", "inventory": "Inventory", "settings": "Settings" },
+    "dashboard": {
+      "welcome": "Manage your store from here.",
+      "products": "Add and edit products, images and variants.",
+      "categories": "Organize products into categories.",
+      "inventory": "Add, remove or correct stock and see the history.",
+      "settings": "Store details, logo, opening hours and account."
+    }
+  },
+  "inventory": {
+    "subtitle": "Stock changes are recorded in the history.", "adjust": "Adjust stock", "searchProduct": "Search for a product to adjust...",
+    "currentStock": "Current stock", "stock": "Stock", "type": "Type", "allTypes": "All types",
+    "types": { "ADD": "Add", "REMOVE": "Remove", "CORRECTION": "Correction" },
+    "quantity": "Quantity", "newTotal": "New total quantity", "initialQty": "Initial quantity", "reason": "Reason",
+    "reasonHint": "At least 3 characters, e.g. \"New delivery\".", "apply": "Apply", "done": "Stock updated",
+    "history": "Stock history", "date": "Date", "change": "Change", "noMovements": "No movements yet", "showAll": "Show all products"
+  },
+  "settings": {
+    "tabStore": "Store", "tabAccount": "Account", "images": "Logo and cover", "logo": "Logo", "cover": "Cover image",
+    "storeInfo": "Store information", "name": "Store name", "address": "Address", "phone": "Phone", "whatsapp": "WhatsApp number",
+    "whatsappHint": "Digits with country code, e.g. +201001234567.", "hoursHint": "Free text, e.g. 09:00-23:00 or closed. Leave empty to hide a day.",
+    "changePassword": "Change password", "changePasswordText": "We will send a code to your current email to confirm the change.",
+    "passwordChanged": "Password changed", "changeEmail": "Change email", "newEmail": "New email", "emailChanged": "Email changed"
+  },
+  "errors": {
+    "generic": "Something went wrong. Please try again.", "loadFailed": "Could not load the data", "tryAgain": "Please try again in a moment.",
+    "notFoundTitle": "Page not found", "notFoundText": "The page you are looking for does not exist or is no longer available.",
+    "VALIDATION_ERROR": "Please check the highlighted fields.", "BAD_REQUEST": "Invalid request", "UNAUTHORIZED": "Please log in again.",
+    "INVALID_CREDENTIALS": "Wrong email or password.", "NOT_FOUND": "Not found.", "CONFLICT": "This action is not allowed now",
+    "PAYLOAD_TOO_LARGE": "The file or request is too large.", "RATE_LIMITED": "Too many attempts. Please wait and try again.",
+    "OTP_INVALID": "The code is wrong or expired.", "OTP_ATTEMPTS_EXCEEDED": "Too many wrong codes. Request a new code.",
+    "OTP_COOLDOWN": "Please wait before requesting another code", "INVALID_FILE_TYPE": "Only JPEG, PNG or WebP images are allowed.",
+    "INVALID_UPLOAD": "Invalid upload.", "IMAGE_UPLOAD_FAILED": "Image upload failed. Please try again.",
+    "MAIL_FAILED": "Could not send the email. Please try again.", "INTERNAL_ERROR": "Server error. Please try again later.",
+    "NETWORK_ERROR": "Network error. Check your connection.", "FORBIDDEN": "This action is not allowed."
+  }
+}
